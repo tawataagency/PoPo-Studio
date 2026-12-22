@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F3F4F6"/>
+  <ellipse cx="300" cy="528" rx="145" ry="18" fill="#0F172A" opacity="0.09"/>
+  <defs>
+    <linearGradient id="toteCanvas" x1="150" y1="200" x2="450" y2="515" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ECE7DE"/>
+      <stop offset="60%" stop-color="#DDD6C9"/>
+      <stop offset="100%" stop-color="#C9C1B3"/>
+    </linearGradient>
+  </defs>
+  <!-- Back Handle -->
+  <path d="M236 226 C236 108 364 108 364 226" stroke="#B6AEA0" stroke-width="18" stroke-linecap="round" fill="none"/>
+  <!-- Front Handle -->
+  <path d="M226 232 C226 92 374 92 374 232" stroke="#D7D0C3" stroke-width="20" stroke-linecap="round" fill="none"/>
+  <path d="M226 232 C226 92 374 92 374 232" stroke="#9F9789" stroke-width="1.5" fill="none"/>
+  <!-- Tote Bag Body -->
+  <path d="M168 220 L432 220 L446 502 Q446 516 430 516 L170 516 Q154 516 154 502 Z" fill="url(#toteCanvas)" stroke="#A79F91" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Top Reinforced Hem -->
+  <path d="M166 244 L434 244" stroke="#9F9789" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <!-- Subtle Fabric Fold Shadows -->
+  <path d="M214 256 Q204 380 218 506" stroke="#B0A89A" stroke-width="2" fill="none" opacity="0.4"/>
+  <path d="M386 256 Q396 380 382 506" stroke="#B0A89A" stroke-width="2" fill="none" opacity="0.4"/>
+  <!-- Minimalist Woven Patch -->
+  <rect x="256" y="344" width="88" height="32" rx="4" fill="#171921"/>
+  <line x1="274" y1="360" x2="326" y2="360" stroke="#E11D74" stroke-width="3" stroke-linecap="round"/>
+  <!-- Bottom Gusset Line -->
+  <path d="M164 494 L436 494" stroke="#9F9789" stroke-width="1.5" opacity="0.5"/>
+</svg>

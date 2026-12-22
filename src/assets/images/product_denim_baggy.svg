@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F3F4F6"/>
+  <ellipse cx="300" cy="542" rx="140" ry="16" fill="#0F172A" opacity="0.08"/>
+  <defs>
+    <linearGradient id="denimGrad" x1="175" y1="80" x2="425" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6082A8"/>
+      <stop offset="50%" stop-color="#4A6B8F"/>
+      <stop offset="100%" stop-color="#355170"/>
+    </linearGradient>
+    <linearGradient id="denimWash" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000" stop-opacity="0.14"/>
+      <stop offset="30%" stop-color="#FFF" stop-opacity="0.12"/>
+      <stop offset="60%" stop-color="#000" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0.16"/>
+    </linearGradient>
+  </defs>
+  <!-- Baggy Wide-Leg Jeans -->
+  <path d="M210 78 L390 78 L422 248 L434 518 L322 522 L300 264 L278 522 L166 518 L178 248 Z" fill="url(#denimGrad)" stroke="#263B52" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M210 78 L390 78 L422 248 L434 518 L322 522 L300 264 L278 522 L166 518 L178 248 Z" fill="url(#denimWash)"/>
+  <!-- Waistband -->
+  <rect x="208" y="76" width="184" height="32" rx="4" fill="#3C5978" stroke="#263B52" stroke-width="2"/>
+  <!-- Belt loops -->
+  <rect x="226" y="76" width="8" height="34" fill="#2F4863"/>
+  <rect x="274" y="76" width="8" height="34" fill="#2F4863"/>
+  <rect x="318" y="76" width="8" height="34" fill="#2F4863"/>
+  <rect x="366" y="76" width="8" height="34" fill="#2F4863"/>
+  <!-- Button & Fly -->
+  <circle cx="300" cy="92" r="7" fill="#CBD5E1" stroke="#475569" stroke-width="1.5"/>
+  <path d="M300 108 L300 184 Q300 202 284 212" stroke="#D9A760" stroke-width="2" fill="none" stroke-dasharray="4 3"/>
+  <!-- Front Pockets -->
+  <path d="M210 112 Q232 152 264 162" stroke="#D9A760" stroke-width="2" fill="none" stroke-dasharray="4 3"/>
+  <path d="M390 112 Q368 152 336 162" stroke="#D9A760" stroke-width="2" fill="none" stroke-dasharray="4 3"/>
+  <path d="M342 128 L372 128 L370 144 Q356 146 342 142 Z" fill="#355170" stroke="#D9A760" stroke-width="1.2"/>
+  <!-- Soft Thigh Fades -->
+  <ellipse cx="242" cy="312" rx="34" ry="88" fill="#FFFFFF" opacity="0.12"/>
+  <ellipse cx="358" cy="312" rx="34" ry="88" fill="#FFFFFF" opacity="0.12"/>
+  <!-- Outseam & Hem Stitch -->
+  <path d="M174 504 L274 508" stroke="#D9A760" stroke-width="2" stroke-dasharray="5 3"/>
+  <path d="M326 508 L426 504" stroke="#D9A760" stroke-width="2" stroke-dasharray="5 3"/>
+</svg>

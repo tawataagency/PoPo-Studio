@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F3F4F6"/>
+  <ellipse cx="300" cy="526" rx="135" ry="17" fill="#0F172A" opacity="0.08"/>
+  <defs>
+    <linearGradient id="pufferMain" x1="160" y1="90" x2="440" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#26282E"/>
+      <stop offset="50%" stop-color="#17191E"/>
+      <stop offset="100%" stop-color="#0D0E12"/>
+    </linearGradient>
+    <linearGradient id="baffleHighlight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.3"/>
+    </linearGradient>
+  </defs>
+  <!-- Stand Collar -->
+  <path d="M236 86 Q300 72 364 86 L374 134 Q300 124 226 134 Z" fill="#17191E" stroke="#0B0C10" stroke-width="2"/>
+  <path d="M236 86 Q300 96 364 86 L370 118 Q300 110 230 118 Z" fill="url(#baffleHighlight)"/>
+  <!-- Main Puffer Vest Body -->
+  <path d="M226 124 L178 148 Q166 226 176 286 L166 490 Q300 502 434 490 L424 286 Q434 226 422 148 L374 124 Q300 144 226 124 Z" fill="url(#pufferMain)" stroke="#0B0C10" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Puffer Baffle Chambers -->
+  <rect x="174" y="152" width="252" height="66" rx="22" fill="url(#baffleHighlight)"/>
+  <rect x="172" y="220" width="256" height="66" rx="22" fill="url(#baffleHighlight)"/>
+  <rect x="170" y="288" width="260" height="66" rx="22" fill="url(#baffleHighlight)"/>
+  <rect x="168" y="356" width="264" height="66" rx="22" fill="url(#baffleHighlight)"/>
+  <rect x="166" y="424" width="268" height="62" rx="20" fill="url(#baffleHighlight)"/>
+  <!-- Horizontal Baffle Seams -->
+  <g stroke="#0A0B0E" stroke-width="2.5">
+    <path d="M174 220 Q300 228 426 220" fill="none"/>
+    <path d="M172 288 Q300 296 428 288" fill="none"/>
+    <path d="M170 356 Q300 364 430 356" fill="none"/>
+    <path d="M168 424 Q300 432 432 424" fill="none"/>
+  </g>
+  <!-- Center Placket & Zipper -->
+  <rect x="294" y="96" width="12" height="398" fill="#0F1115"/>
+  <line x1="300" y1="96" x2="300" y2="494" stroke="#64748B" stroke-width="2" stroke-dasharray="3 2"/>
+  <rect x="295" y="102" width="10" height="18" rx="2" fill="#94A3B8"/>
+  <!-- Side Welt Pockets -->
+  <path d="M206 346 L220 430" stroke="#3F4450" stroke-width="5" stroke-linecap="round"/>
+  <path d="M394 346 L380 430" stroke="#3F4450" stroke-width="5" stroke-linecap="round"/>
+</svg>

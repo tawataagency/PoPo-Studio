@@ -1,0 +1,8 @@
+{
+  "name": "پوپو استودیو",
+  "description": "پیش‌نمایش فروشگاه اینترنتی پوپو استودیو— فروش و پخش عمده انواع پوشاک مدرن و ترند",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

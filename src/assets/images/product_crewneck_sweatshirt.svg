@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F3F4F6"/>
+  <ellipse cx="300" cy="528" rx="145" ry="18" fill="#0F172A" opacity="0.08"/>
+  <defs>
+    <linearGradient id="crewBody" x1="160" y1="120" x2="440" y2="490" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="55%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="crewShade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+  <!-- Left Sleeve -->
+  <path d="M180 142 L106 196 L78 408 L138 424 L178 265 L196 198 Z" fill="url(#crewBody)" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M78 408 L138 424 L132 452 L74 436 Z" fill="#0F172A"/>
+  <!-- Right Sleeve -->
+  <path d="M420 142 L494 196 L522 408 L462 424 L422 265 L404 198 Z" fill="url(#crewBody)" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M522 408 L462 424 L468 452 L526 436 Z" fill="#0F172A"/>
+  <!-- Main Torso -->
+  <path d="M225 112 Q300 132 375 112 L428 140 L418 468 L182 468 L172 140 Z" fill="url(#crewBody)" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M225 112 Q300 132 375 112 L428 140 L418 468 L182 468 L172 140 Z" fill="url(#crewShade)"/>
+  <!-- Ribbed Collar -->
+  <path d="M225 112 Q300 162 375 112 Q366 130 300 148 Q234 130 225 112 Z" fill="#0F172A"/>
+  <path d="M228 112 Q300 132 372 112 Q362 150 300 162 Q238 150 228 112 Z" fill="#475569" opacity="0.35"/>
+  <path d="M236 116 Q300 136 364 116" stroke="#94A3B8" stroke-width="1.5" opacity="0.5"/>
+  <!-- V-Stitch Triangle Detail -->
+  <path d="M284 152 L300 176 L316 152" stroke="#94A3B8" stroke-width="2" fill="none" stroke-linejoin="round" opacity="0.55"/>
+  <!-- Drop Shoulder Seam Lines -->
+  <path d="M180 142 Q194 205 186 250" stroke="#94A3B8" stroke-width="1.5" fill="none" opacity="0.3"/>
+  <path d="M420 142 Q406 205 414 250" stroke="#94A3B8" stroke-width="1.5" fill="none" opacity="0.3"/>
+  <!-- Bottom Hem Rib -->
+  <rect x="182" y="468" width="236" height="34" rx="4" fill="#0F172A"/>
+  <g stroke="#334155" stroke-width="1.5" opacity="0.6">
+    <line x1="202" y1="472" x2="202" y2="498"/>
+    <line x1="222" y1="472" x2="222" y2="498"/>
+    <line x1="242" y1="472" x2="242" y2="498"/>
+    <line x1="262" y1="472" x2="262" y2="498"/>
+    <line x1="282" y1="472" x2="282" y2="498"/>
+    <line x1="302" y1="472" x2="302" y2="498"/>
+    <line x1="322" y1="472" x2="322" y2="498"/>
+    <line x1="342" y1="472" x2="342" y2="498"/>
+    <line x1="362" y1="472" x2="362" y2="498"/>
+    <line x1="382" y1="472" x2="382" y2="498"/>
+    <line x1="402" y1="472" x2="402" y2="498"/>
+  </g>
+</svg>

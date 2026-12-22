@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F3F4F6"/>
+  <ellipse cx="300" cy="442" rx="190" ry="24" fill="#0F172A" opacity="0.1"/>
+  <defs>
+    <linearGradient id="capDome" x1="160" y1="170" x2="430" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#27272A"/>
+      <stop offset="50%" stop-color="#18181B"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </linearGradient>
+    <linearGradient id="capBrim" x1="140" y1="320" x2="480" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3F3F46"/>
+      <stop offset="45%" stop-color="#18181B"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </linearGradient>
+  </defs>
+  <!-- Dome Crown -->
+  <path d="M138 358 C138 220 208 164 306 164 C402 164 468 226 468 352 C398 378 214 382 138 358 Z" fill="url(#capDome)" stroke="#09090B" stroke-width="2.5"/>
+  <!-- Top Button -->
+  <ellipse cx="306" cy="164" rx="14" ry="7" fill="#3F3F46" stroke="#09090B" stroke-width="1.5"/>
+  <!-- Panel Seam Lines -->
+  <path d="M306 168 Q266 254 252 368" stroke="#52525B" stroke-width="1.5" fill="none" opacity="0.65"/>
+  <path d="M306 168 Q358 250 374 364" stroke="#52525B" stroke-width="1.5" fill="none" opacity="0.65"/>
+  <!-- Ventilation Eyelets -->
+  <circle cx="242" cy="240" r="4" fill="#09090B" stroke="#52525B" stroke-width="1.2"/>
+  <circle cx="364" cy="236" r="4" fill="#09090B" stroke="#52525B" stroke-width="1.2"/>
+  <!-- Minimal Embroidered Accent Mark -->
+  <path d="M196 300 Q212 284 228 300" stroke="#E11D74" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <!-- Curved Brim Visor -->
+  <path d="M138 352 C92 372 78 396 98 414 C156 440 278 442 360 404 C382 394 386 376 374 364 C290 380 202 376 138 352 Z" fill="url(#capBrim)" stroke="#09090B" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M110 398 C166 420 274 422 350 388" stroke="#52525B" stroke-width="1.5" fill="none" stroke-dasharray="5 3" opacity="0.6"/>
+</svg>
